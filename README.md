@@ -1,6 +1,6 @@
 # EZ OS (beta)
 
-Download the ISO from [Releases](https://github.com/ez-os-linux/EZ-OS-BETA/releases).
+**Download:** [official website](https://ez-linux.maksgalan2013.workers.dev) (latest version, SHA-256, how to install) or [Releases](https://github.com/ez-os-linux/EZ-OS-BETA/releases).
 
 **Community, help and beta testing:** [join the EZ OS Discord](https://discord.gg/eQbM53fCCw)
 
